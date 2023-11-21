@@ -1,1 +1,1 @@
-Welcome to the Minejago wiki!
+The Minejago wiki can be found at https://minejagowiki.thomasglasser.dev/
