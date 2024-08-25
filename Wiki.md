@@ -1,1 +1,0 @@
-[![Read the Documentation](https://rawcdn.githack.com/intergrav/devins-badges/1aec26abb75544baec37249f42008b2fcc0e731f/assets/cozy/documentation/ghpages_vector.svg)](https://minejagowiki.thomasglasser.dev/)
